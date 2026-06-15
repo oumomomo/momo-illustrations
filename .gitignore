@@ -1,0 +1,8 @@
+# Keep generated drafts local unless they are curated examples.
+assets/examples/*.png
+!assets/examples/01-main-visual-arrows.png
+!assets/examples/02-method-cards-arrows.png
+!assets/examples/03-workflow-modules-arrows.png
+!assets/examples/04-troubleshooting-broken-arrow.png
+!assets/examples/05-learning-path-arrows.png
+!assets/examples/06-video-storyboard-arrows.png

@@ -1,0 +1,6 @@
+interface:
+  display_name: "momo IP 科普插画"
+  short_description: "生成 momo、糯米、旺旺参与讲解的活泼手绘科普配图和视频分镜"
+  default_prompt: "Use $momo-illustrations to 为这篇内容设计并生成 momo IP 科普插画或视频分镜。"
+policy:
+  allow_implicit_invocation: true
